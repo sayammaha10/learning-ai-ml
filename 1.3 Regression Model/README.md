@@ -13,3 +13,4 @@ This section covers the linear regression model, its cost function, and how the 
 ## Labs
 
 1. [Model Representation](./labs/model-representation/model-representation.ipynb)
+2. [Cost Function](./labs/cost-function/cost-function.ipynb)
