@@ -10,3 +10,7 @@ This section introduces the gradient descent algorithm, explains how it works, a
 4. [Learning Rate](./learning-rate.md)
 5. [Gradient Descent for Linear Regression](./gradient-descent-for-linear-regression.md)
 6. [Running Gradient Descent](./running-gradient-descent.md)
+
+## Labs
+
+1. [Gradient Descent for Linear Regression](./labs/gradient-descent/gradient-descent.ipynb)
