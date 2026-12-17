@@ -1,0 +1,77 @@
+# Learning AI/ML
+
+This repository documents my learning journey in Artificial Intelligence (AI) and Machine Learning (ML). It serves as a record of the concepts I study, the code I write, and the practical exercises I complete as I develop my understanding of AI/ML.
+
+## Table of Contents
+
+<details open>
+<summary><strong>1. Supervised Machine Learning: Regression and Classification</strong></summary>
+<br>
+
+**Resource:** [Machine Learning Specialization — DeepLearning.AI](https://www.deeplearning.ai/specializations/machine-learning)
+
+| Section | Title                                        | Link                                                                          |
+| :------ | :------------------------------------------- | :---------------------------------------------------------------------------- |
+| 1.1     | Overview of Machine Learning                 | [Notes & Labs](./1.1%20Overview%20of%20Machine%20Learning/)                   |
+| 1.2     | Supervised vs. Unsupervised Machine Learning | [Notes & Labs](./1.2%20Supervised%20vs.%20Unsupervised%20Machine%20Learning/) |
+| 1.3     | Regression Model                             | [Notes & Labs](./1.3%20Regression%20Model/)                                   |
+| 1.4     | Train the Model with Gradient Descent        | [Notes & Labs](./1.4%20Train%20the%20Model%20with%20Gradient%20Descent/)      |
+| 1.5     | Multiple Linear Regression                   | [Notes & Labs](./1.5%20Multiple%20Linear%20Regression/)                       |
+| 1.6     | Gradient Descent in Practice                 | [Notes & Labs](./1.6%20Gradient%20Descent%20in%20Practice/)                   |
+
+</details>
+
+## 1. Supervised Machine Learning: Regression and Classification
+
+### 1.1 Overview of Machine Learning
+
+- **Introduction to Machine Learning:** Learned what machine learning is and how it enables computers to learn from data to make predictions or decisions.
+- **Applications of Machine Learning:** Explored how machine learning is applied in areas such as recommendation systems, image recognition, speech recognition, and other real-world problems.
+
+[Notes & Labs](./1.1%20Overview%20of%20Machine%20Learning/)
+
+### 1.2 Supervised vs. Unsupervised Machine Learning
+
+- **Supervised Learning:** Learned how algorithms use labeled data to map inputs to outputs, including its two major types: regression and classification.
+- **Unsupervised Learning:** Learned how algorithms discover patterns and structures in unlabeled data through techniques such as clustering, anomaly detection, and dimensionality reduction.
+
+[Notes & Labs](./1.2%20Supervised%20vs.%20Unsupervised%20Machine%20Learning/)
+
+### 1.3 Regression Model
+
+- **Linear Regression Model:** Learned how linear regression uses a straight line to predict numerical values, including how input features, target values, and training examples are represented in a training set.
+- **Cost Function:** Learned how the cost function measures the prediction errors of a linear regression model using squared errors.
+- **Cost Function Intuition:** Explored how different values of the model parameter affect the cost and how the cost function helps identify better-fitting models.
+- **Visualizing the Cost Function:** Learned how three-dimensional surface plots and contour plots represent the cost function and help visualize its minimum.
+- **Visualization Examples:** Compared different parameter values to understand how the prediction line's fit relates to its corresponding cost.
+
+[Notes & Labs](./1.3%20Regression%20Model/)
+
+### 1.4 Train the Model with Gradient Descent
+
+- **Gradient Descent:** Learned how gradient descent systematically finds parameter values that minimize a cost function by repeatedly taking steps in the direction of steepest descent.
+- **Implementing Gradient Descent:** Learned the update rules for the parameters $w$ and $b$, the role of the learning rate $\alpha$, and the importance of simultaneous updates.
+- **Gradient Descent Intuition:** Developed an understanding of how the size and direction of each step depend on the learning rate and the derivative of the cost function.
+- **Learning Rate:** Explored how different values of the learning rate affect the behavior of gradient descent, including the risks of steps that are too large or too small.
+- **Gradient Descent for Linear Regression:** Derived the specific derivatives of the squared error cost function and applied them to train a linear regression model.
+- **Running Gradient Descent:** Observed how the algorithm iteratively improves the model parameters until it converges to a minimum of the cost function.
+
+[Notes & Labs](./1.4%20Train%20the%20Model%20with%20Gradient%20Descent/)
+
+### 1.5 Multiple Linear Regression
+
+- **Multiple Features:** Learned how linear regression extends to handle multiple input features ($x_1, x_2, \dots, x_n$) and weights ($w_1, w_2, \dots, w_n$).
+- **Vectorization:** Learned how to use NumPy and dot products to write cleaner, faster, and parallelized code for model predictions and updates.
+- **Gradient Descent for Multiple Linear Regression:** Learned how gradient descent updates multiple weight parameters ($w_1, \dots, w_n$) and $b$ simultaneously to minimize the cost function.
+
+[Notes & Labs](./1.5%20Multiple%20Linear%20Regression/)
+
+### 1.6 Gradient Descent in Practice
+
+- **Feature Scaling:** Learned how rescaling features (such as mean normalization, z-score normalization, or range scaling) speeds up gradient descent and improves contour shapes.
+- **Checking gradient descent for convergence:** Learned how to plot cost over iterations to verify convergence.
+- **Choosing the learning rate:** Explored how learning rate choices affect convergence speed and stability.
+- **Feature engineering:** Learned how creating new features from existing inputs improves model representation.
+- **Polynomial regression:** Learned how polynomial features allow linear regression models to fit non-linear curves.
+
+[Notes & Labs](./1.6%20Gradient%20Descent%20in%20Practice/)
