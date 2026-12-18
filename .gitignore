@@ -5,4 +5,5 @@ __pycache__/
 # DeepLearning.AI course helper files
 deeplearning.mplstyle
 lab_utils_*.py
+plt_*.py
 public_tests.py
