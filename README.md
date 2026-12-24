@@ -8,7 +8,7 @@ This repository documents my learning journey in Artificial Intelligence (AI) an
 <summary><strong>1. Supervised Machine Learning: Regression and Classification</strong></summary>
 <br>
 
-**Resource:** [Machine Learning Specialization — DeepLearning.AI](https://www.deeplearning.ai/specializations/machine-learning)
+**Resource:** [Machine Learning Specialization - DeepLearning.AI](https://deeplearning.ai)
 
 | Section | Title                                        | Link                                                                          |
 | :------ | :------------------------------------------- | :---------------------------------------------------------------------------- |
@@ -18,6 +18,7 @@ This repository documents my learning journey in Artificial Intelligence (AI) an
 | 1.4     | Train the Model with Gradient Descent        | [Notes & Labs](./1.4%20Train%20the%20Model%20with%20Gradient%20Descent/)      |
 | 1.5     | Multiple Linear Regression                   | [Notes & Labs](./1.5%20Multiple%20Linear%20Regression/)                       |
 | 1.6     | Gradient Descent in Practice                 | [Notes & Labs](./1.6%20Gradient%20Descent%20in%20Practice/)                   |
+| 1.7     | Classification with Logistic Regression      | [Notes & Labs](./1.7%20Classification%20with%20Logistic%20Regression/)        |
 
 </details>
 
@@ -75,3 +76,11 @@ This repository documents my learning journey in Artificial Intelligence (AI) an
 - **Polynomial regression:** Learned how polynomial features allow linear regression models to fit non-linear curves.
 
 [Notes & Labs](./1.6%20Gradient%20Descent%20in%20Practice/)
+
+### 1.7 Classification with Logistic Regression
+
+- **Motivations for Classification:** Learned why linear regression is poorly suited for binary classification tasks (such as predicting $0$ or $1$) and how classification predicts discrete categories.
+- **Logistic Regression:** Learned how the sigmoid (or logistic) function $g(z) = \frac{1}{1 + e^{-z}}$ outputs probabilities between $0$ and $1$ for binary classification.
+- **Decision Boundary:** Explored how setting a prediction threshold creates linear and non-linear decision boundaries that separate classes.
+
+[Notes & Labs](./1.7%20Classification%20with%20Logistic%20Regression/)
