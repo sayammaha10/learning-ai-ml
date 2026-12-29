@@ -19,6 +19,7 @@ This repository documents my learning journey in Artificial Intelligence (AI) an
 | 1.5     | Multiple Linear Regression                   | [Notes & Labs](./1.5%20Multiple%20Linear%20Regression/)                       |
 | 1.6     | Gradient Descent in Practice                 | [Notes & Labs](./1.6%20Gradient%20Descent%20in%20Practice/)                   |
 | 1.7     | Classification with Logistic Regression      | [Notes & Labs](./1.7%20Classification%20with%20Logistic%20Regression/)        |
+| 1.8     | Cost Function for Logistic Regression        | [Notes & Labs](./1.8%20Cost%20Function%20for%20Logistic%20Regression/)        |
 
 </details>
 
@@ -70,10 +71,10 @@ This repository documents my learning journey in Artificial Intelligence (AI) an
 ### 1.6 Gradient Descent in Practice
 
 - **Feature Scaling:** Learned how rescaling features (such as mean normalization, z-score normalization, or range scaling) speeds up gradient descent and improves contour shapes.
-- **Checking gradient descent for convergence:** Learned how to plot cost over iterations to verify convergence.
-- **Choosing the learning rate:** Explored how learning rate choices affect convergence speed and stability.
-- **Feature engineering:** Learned how creating new features from existing inputs improves model representation.
-- **Polynomial regression:** Learned how polynomial features allow linear regression models to fit non-linear curves.
+- **Checking Gradient Descent for Convergence:** Learned how to plot cost over iterations to verify convergence.
+- **Choosing the Learning Rate:** Explored how learning rate choices affect convergence speed and stability.
+- **Feature Engineering:** Learned how creating new features from existing inputs improves model representation.
+- **Polynomial Regression:** Learned how polynomial features allow linear regression models to fit non-linear curves.
 
 [Notes & Labs](./1.6%20Gradient%20Descent%20in%20Practice/)
 
@@ -84,3 +85,10 @@ This repository documents my learning journey in Artificial Intelligence (AI) an
 - **Decision Boundary:** Explored how setting a prediction threshold creates linear and non-linear decision boundaries that separate classes.
 
 [Notes & Labs](./1.7%20Classification%20with%20Logistic%20Regression/)
+
+### 1.8 Cost Function for Logistic Regression
+
+- **Cost Function for Logistic Regression:** Learned why squared error produces a non-convex cost surface with local minima for logistic regression and how the logistic loss (log-loss) function creates a convex cost function.
+- **Simplified Cost Function for Logistic Regression:** Combined the two piecewise logistic loss cases ($y = 1$ and $y = 0$) into a single, compact formula used for optimization.
+
+[Notes & Labs](./1.8%20Cost%20Function%20for%20Logistic%20Regression/)
