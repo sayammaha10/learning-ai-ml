@@ -20,6 +20,7 @@ This repository documents my learning journey in Artificial Intelligence (AI) an
 | 1.6     | Gradient Descent in Practice                 | [Notes & Labs](./1.6%20Gradient%20Descent%20in%20Practice/)                   |
 | 1.7     | Classification with Logistic Regression      | [Notes & Labs](./1.7%20Classification%20with%20Logistic%20Regression/)        |
 | 1.8     | Cost Function for Logistic Regression        | [Notes & Labs](./1.8%20Cost%20Function%20for%20Logistic%20Regression/)        |
+| 1.9     | Gradient Descent for Logistic Regression     | [Notes & Labs](./1.9%20Gradient%20Descent%20for%20Logistic%20Regression/)     |
 
 </details>
 
@@ -92,3 +93,10 @@ This repository documents my learning journey in Artificial Intelligence (AI) an
 - **Simplified Cost Function for Logistic Regression:** Combined the two piecewise logistic loss cases ($y = 1$ and $y = 0$) into a single, compact formula used for optimization.
 
 [Notes & Labs](./1.8%20Cost%20Function%20for%20Logistic%20Regression/)
+
+### 1.9 Gradient Descent for Logistic Regression
+
+- **Gradient Descent Implementation:** Learned how to apply gradient descent to minimize the logistic regression cost function by simultaneously updating parameters $\vec{w}$ and $b$.
+- **Comparison with Linear Regression:** Explored how the gradient descent update rule looks identical to linear regression, but differs fundamentally because $f_{\vec{w},b}(\vec{x})$ uses the sigmoid function rather than a linear function.
+
+[Notes & Labs](./1.9%20Gradient%20Descent%20for%20Logistic%20Regression/)
