@@ -21,6 +21,7 @@ This repository documents my learning journey in Artificial Intelligence (AI) an
 | 1.7     | Classification with Logistic Regression      | [Notes & Labs](./1.7%20Classification%20with%20Logistic%20Regression/)        |
 | 1.8     | Cost Function for Logistic Regression        | [Notes & Labs](./1.8%20Cost%20Function%20for%20Logistic%20Regression/)        |
 | 1.9     | Gradient Descent for Logistic Regression     | [Notes & Labs](./1.9%20Gradient%20Descent%20for%20Logistic%20Regression/)     |
+| 1.10    | The Problem of Overfitting                   | [Notes & Labs](./1.10%20The%20Problem%20of%20Overfitting/)                    |
 
 </details>
 
@@ -100,3 +101,12 @@ This repository documents my learning journey in Artificial Intelligence (AI) an
 - **Comparison with Linear Regression:** Explored how the gradient descent update rule looks identical to linear regression, but differs fundamentally because $f_{\vec{w},b}(\vec{x})$ uses the sigmoid function rather than a linear function.
 
 [Notes & Labs](./1.9%20Gradient%20Descent%20for%20Logistic%20Regression/)
+
+### 1.10 The Problem of Overfitting
+
+- **The Problem of Overfitting:** Learned the difference between underfitting (high bias), a good fit (generalization), and overfitting (high variance) across regression and classification models.
+- **Addressing Overfitting:** Explored three main techniques to reduce overfitting: collecting more training data, selecting a subset of relevant features, and applying regularization to shrink parameter values $\vec{w}$.
+- **Cost Function with Regularization:** Learned how adding a regularization term $\frac{\lambda}{2m} \sum_{j=1}^n w_j^2$ penalizes large weights and balances fitting the training data against keeping parameters small.
+- **Regularized Linear & Logistic Regression:** Derived and implemented regularized gradient descent updates for both linear regression and logistic regression.
+
+[Notes & Labs](./1.10%20The%20Problem%20of%20Overfitting/)
